@@ -140,6 +140,13 @@ class Biaya(unittest.TestCase):
         with self.assertRaises(ue.NumbersError):
             ue.analyse(simple(tax={"entity": "yayasan"}))
 
+    def test_tanpa_biaya_tetap_tidak_ada_titik_impas(self):
+        s = simple(fixed_monthly=[], startup=[])
+        a = ue.analyse(s)
+        self.assertEqual(a["breakeven_per_month"], 0)
+        self.assertEqual(a["cash_needed"], 0)
+        self.assertIn("Tidak ada biaya tetap", ue.report(s, a))
+
     def test_harga_di_bawah_biaya_ditandai(self):
         a = ue.analyse(simple(price=5000))
         self.assertTrue(math.isinf(a["breakeven_per_month"]))

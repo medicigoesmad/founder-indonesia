@@ -403,6 +403,8 @@ def report(spec, a):
     L.append("")
     if math.isinf(a["breakeven_per_month"]):
         L.append("- **Titik impas: tidak pernah tercapai** (setiap %s rugi)." % u)
+    elif a["breakeven_per_month"] == 0:
+        L.append("- **Tidak ada biaya tetap**, jadi tidak ada titik impas: setiap %s yang terjual langsung menyisakan %s." % (u, uang(a["contribution"], cur)))
     else:
         L.append("- **Titik impas: %s %s per bulan** (sekitar %s per hari). Di bawah itu, usaha rugi setiap bulan."
                  % (angka(math.ceil(a["breakeven_per_month"])), u, angka(a["breakeven_per_day"], 1)))
