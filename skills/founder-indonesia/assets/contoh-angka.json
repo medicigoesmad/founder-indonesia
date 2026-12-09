@@ -1,0 +1,88 @@
+{
+  "business": "Kopi Pagi (contoh: kios kopi susu gula aren di Surabaya)",
+  "unit": "cup",
+  "price": 18000,
+  "currency": "Rp",
+  "variable": [
+    {
+      "label": "Espresso, susu, gula aren, es (estimasi)",
+      "cost": 5600
+    },
+    {
+      "label": "Cup, tutup, sedotan",
+      "cost": 1200
+    },
+    {
+      "label": "Komisi aplikasi pesan-antar, rata-rata semua pesanan (estimasi)",
+      "pct": 0.06
+    }
+  ],
+  "fixed_monthly": [
+    {
+      "label": "Sewa kios",
+      "cost": 3000000
+    },
+    {
+      "label": "Gaji 2 barista (UMK Surabaya 2026)",
+      "cost": 10577592,
+      "thr": true
+    },
+    {
+      "label": "BPJS bagian pemberi kerja (sekitar 10,24% gaji)",
+      "cost": 1083000
+    },
+    {
+      "label": "Listrik, air, internet",
+      "cost": 1150000
+    }
+  ],
+  "startup": [
+    {
+      "label": "Mesin espresso",
+      "cost": 15000000
+    },
+    {
+      "label": "Grinder",
+      "cost": 4000000
+    },
+    {
+      "label": "Kulkas dan freezer",
+      "cost": 3500000
+    },
+    {
+      "label": "Booth dan papan nama",
+      "cost": 6000000
+    },
+    {
+      "label": "Stok awal",
+      "cost": 2000000
+    },
+    {
+      "label": "Promo pembukaan",
+      "cost": 1500000
+    }
+  ],
+  "days_per_month": 30,
+  "capacity_per_day": 400,
+  "plan_per_day": 110,
+  "ramp_per_day": [
+    40,
+    55,
+    45,
+    70,
+    80,
+    90,
+    95,
+    100,
+    105,
+    110,
+    110,
+    115
+  ],
+  "start_month": 1,
+  "lebaran_month": 3,
+  "tax": {
+    "entity": "orang_pribadi"
+  },
+  "capital_available": 40000000
+}

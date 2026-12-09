@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "founder-indonesia",
+  "description": "founder-skill versi Indonesia",
+  "owner": {
+    "name": "medicigoesmad"
+  },
+  "plugins": [
+    {
+      "name": "founder-indonesia",
+      "description": "Sebelas tahap menguji usaha sebelum diluncurkan, untuk konteks Indonesia. Adaptasi dari founder-skill karya Jake Schincariol (https://github.com/Jakeschincariol/founder-skill).",
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://github.com/medicigoesmad/founder-indonesia"
+    }
+  ]
+}

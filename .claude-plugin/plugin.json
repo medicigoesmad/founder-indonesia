@@ -1,0 +1,12 @@
+{
+  "name": "founder-indonesia",
+  "description": "Menguji ide bisnis di Indonesia sebelum uang keluar: dewan direksi empat lensa, panel pembeli simulasi, harga, CFO dengan pajak UMKM, THR dan tempo, legalitas, pemasaran dan rencana bisnis. Adaptasi dari founder-skill karya Jake Schincariol. MIT.",
+  "version": "1.0.0",
+  "author": {
+    "name": "medicigoesmad"
+  },
+  "homepage": "https://github.com/medicigoesmad/founder-indonesia",
+  "repository": "https://github.com/medicigoesmad/founder-indonesia",
+  "license": "MIT",
+  "keywords": ["claude-skills", "indonesia", "umkm", "business-plan", "unit-economics", "founder-skill"]
+}

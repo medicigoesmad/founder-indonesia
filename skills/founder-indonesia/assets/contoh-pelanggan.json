@@ -1,0 +1,45 @@
+{
+  "business": "Kopi Pagi (contoh: kios kopi susu gula aren di Surabaya)",
+  "target": "Mahasiswa dan pekerja muda 18 sampai 35 tahun di Surabaya Timur yang minum kopi kekinian 3 kali seminggu atau lebih",
+  "where": "Jalan Kertajaya, Surabaya",
+  "age": [18, 35],
+  "income_label": "Uang yang kamu pegang sekitar {income} per bulan (uang saku atau gaji).",
+  "segments": [
+    {"name": "Mahasiswa", "share": 0.45, "income": [1500000, 3500000]},
+    {"name": "Pekerja baru (gaji sekitar UMK)", "share": 0.40, "income": [5000000, 8000000]},
+    {"name": "Pekerja mapan", "share": 0.15, "income": [8000000, 15000000]}
+  ],
+  "behaviours": [
+    {"name": "Pelanggan harian", "share": 0.20, "how": "Beli minuman yang sama di tempat yang sama hampir setiap pagi."},
+    {"name": "Pemburu promo", "share": 0.22, "how": "Menunggu diskon aplikasi, cashback e-wallet, atau beli 1 gratis 1."},
+    {"name": "Ikut tren", "share": 0.15, "how": "Mencoba tempat yang lagi ramai di TikTok dan memposting di story."},
+    {"name": "Nongkrong", "share": 0.15, "how": "Butuh tempat duduk, colokan, dan Wi-Fi untuk mengerjakan tugas."},
+    {"name": "Setia ke kedai langganan", "share": 0.15, "how": "Sudah punya kedai favorit, baristanya hafal pesanannya."},
+    {"name": "Hemat", "share": 0.13, "how": "Lebih sering bikin kopi sachet sendiri, beli di luar hanya sesekali."}
+  ],
+  "objections": [
+    "Rp18 ribu lumayan, sachet cuma 2 ribu",
+    "Kedai langgananku lebih dekat",
+    "Gula arennya asli atau sirup?",
+    "Nggak ada tempat duduk buat nugas",
+    "Di aplikasi ongkirnya bikin mahal",
+    "Coba sekali boleh, tiap hari nggak dulu"
+  ],
+  "habits": [
+    "kamu lewat Jalan Kertajaya setiap berangkat kuliah atau kerja",
+    "kamu ngopi bareng teman setelah kelas sore",
+    "gajian atau kiriman uang saku masuk tanggal 25",
+    "kamu sering pesan minuman lewat aplikasi pesan-antar saat hujan"
+  ],
+  "payment_methods": [
+    {"name": "QRIS", "share": 0.50},
+    {"name": "Tunai", "share": 0.20},
+    {"name": "Saldo e-wallet di aplikasi pesan-antar", "share": 0.20},
+    {"name": "Transfer bank", "share": 0.10}
+  ],
+  "channels": [
+    {"name": "Datang langsung ke kios", "share": 0.55},
+    {"name": "Aplikasi pesan-antar (GoFood, GrabFood, ShopeeFood)", "share": 0.35},
+    {"name": "Pesan lewat WhatsApp", "share": 0.10}
+  ]
+}
