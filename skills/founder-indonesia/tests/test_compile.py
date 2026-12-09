@@ -53,6 +53,12 @@ class Susun(unittest.TestCase):
         self.assertIn("Pajak dan legalitas yang terpicu angka", text)
         self.assertIn("- Panel pembeli: jalankan tahap panel konsumen", text)
 
+    def test_tanpa_biaya_tetap(self):
+        self.numbers(fixed_monthly=[], startup=[], lebaran_month=None, capital_available=0)
+        v, text = plan.compile_plan(self.d)
+        self.assertEqual(v, "Layak")
+        self.assertIn("| Titik impas | tidak ada, karena tidak ada biaya tetap |", text)
+
     def test_panel_lemah_belum(self):
         self.numbers(capital_available=60000000)
         self.panel(12)

@@ -127,7 +127,8 @@ def compile_plan(d, min_buy_rate=0.25):
         L += ["| angka kunci | |", "| --- | ---: |",
               "| Harga | %s per %s |" % (ue.uang(numbers["price"], cur), numbers["unit"]),
               "| Margin pada rencana | %s per %s |" % (ue.persen(numbers["margin_at_plan"]), numbers["unit"]),
-              "| Titik impas | %s %s per bulan |" % ("tidak pernah" if math.isinf(be) else ue.angka(math.ceil(be)), numbers["unit"]),
+              ("| Titik impas | tidak ada, karena tidak ada biaya tetap |" if be == 0 else
+               "| Titik impas | %s %s per bulan |" % ("tidak pernah" if math.isinf(be) else ue.angka(math.ceil(be)), numbers["unit"])),
               "| Omzet tahun 1 | %s |" % ue.uang(numbers["year1_revenue"], cur),
               "| Laba operasional tahun 1 | %s |" % ue.uang(numbers["year1_profit"], cur),
               "| Pajak tahun 1 (perkiraan) | %s |" % ue.uang(numbers["year1_tax"], cur),
